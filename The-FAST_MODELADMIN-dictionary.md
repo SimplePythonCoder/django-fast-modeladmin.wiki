@@ -1,4 +1,4 @@
-# The FAST_MODELADMIN dictionary
+# Keys
 Here will be listed all the keys that django-fast-modeladmin uses to modify the admin site.
 
 ## Model
@@ -17,7 +17,7 @@ FAST_MODELADMIN = ({'model': 'app_name.model_name', 'columns': ['col1', 'col2']}
 this will only work with the model fields.
 
 ## Sort
-will sort the according to the column selected.
+will sort according to the column selected.
 ```python
 FAST_MODELADMIN = ({'model': 'app_name.model_name', 'sort': ['field']},)
 ```
